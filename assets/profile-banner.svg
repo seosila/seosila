@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+<title id="title">SEO SILA — Technical SEO, web products and AI automation</title><desc id="description">Dark navy portfolio banner with an upward graph and colorful accents.</desc>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b1325"/><stop offset="1" stop-color="#172444"/></linearGradient><linearGradient id="line" x1="0" x2="1"><stop stop-color="#79e7dc"/><stop offset=".65" stop-color="#8f9bff"/><stop offset="1" stop-color="#e7a5ff"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#fff" stroke-opacity=".055"/></pattern></defs>
+<rect width="1200" height="300" rx="22" fill="url(#bg)"/><rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+<path d="M720 237H1140M720 183H1140M720 129H1140M720 75H1140" stroke="#93a1c4" stroke-opacity=".13" stroke-dasharray="4 7"/>
+<path d="M740 222L810 194L869 210L931 143L993 161L1057 103L1138 65" fill="none" stroke="url(#line)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#89f0d7"><circle cx="740" cy="222" r="5"/><circle cx="931" cy="143" r="5"/><circle cx="1138" cy="65" r="7"/></g>
+<rect x="57" y="46" width="152" height="30" rx="15" fill="#79e7dc" fill-opacity=".12" stroke="#79e7dc" stroke-opacity=".5"/>
+<text x="75" y="66" fill="#9cf2e4" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">SEO  /  DIGITAL</text>
+<text x="55" y="145" fill="#f3f6ff" font-family="Arial,sans-serif" font-size="73" font-weight="750" letter-spacing="-2">SEO<tspan fill="#79e7dc"> SILA</tspan></text>
+<text x="59" y="191" font-family="Arial,sans-serif" font-size="24" font-weight="600" fill="#dbe4ff">Search strategy. Web products. AI automation.</text>
+<text x="59" y="235" font-family="Arial,sans-serif" font-size="18" fill="#a8b8da">Building useful digital experiences that people can find and use.</text>
+<rect x="58" y="259" width="110" height="4" rx="2" fill="#79e7dc"/><rect x="175" y="259" width="53" height="4" rx="2" fill="#8f9bff"/><rect x="235" y="259" width="27" height="4" rx="2" fill="#e7a5ff"/>
+</svg>
