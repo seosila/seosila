@@ -42,8 +42,8 @@ I use AI-assisted development to accelerate implementation, while maintaining a 
 </tr>
 <tr>
 <td align="center"><strong>AI</strong></td>
-<td><strong>SellBetterAI</strong><br>Curated AI tools for marketing, sales, productivity and business growth.</td>
-<td><a href="https://sellbetterai.com/">Live site</a><br><a href="https://github.com/seosila/best-ai-tools-to-boost-sales--productivity---growth-2025-05-10-n139z">Repository</a></td>
+<td><strong>SellBetterAI</strong><br>Bilingual AI software directory with 59 tool profiles per language, seven original marketing tools, 80 editorial and research pages, and a public pricing dataset.</td>
+<td><a href="https://sellbetterai.com/">Live site</a><br><a href="https://github.com/seosila/best-ai-tools-to-boost-sales--productivity---growth-2025-05-10-n139z">Source &amp; case study</a><br><sub>HTML · CSS · JavaScript · EN/DE</sub></td>
 </tr>
 <tr>
 <td align="center"><strong>AI</strong></td>
@@ -52,12 +52,24 @@ I use AI-assisted development to accelerate implementation, while maintaining a 
 </tr>
 </table>
 
+## Selected case study — SellBetterAI
+
+**Objective:** build a multilingual AI software discovery and marketing utility platform, combining technical SEO with generative engine optimization (GEO) and answer engine optimization (AEO).
+
+**My work:** keyword and competitor research, information architecture, redesign, German localization, AI-assisted development of browser-based calculators, editorial planning, technical SEO, structured data, internal linking and deployment.
+
+**Implementation snapshot (December 2026):** 59 bilingual profile pairs with concise answer-led summaries, seven free bilingual tools, 80 guides/comparisons/research pages, and 268 canonical sitemap URLs. Published a 59-product pricing evidence study with official sources, methodology and a downloadable CSV dataset.
+
+[Explore the directory](https://sellbetterai.com/tools.html) · [Try the free tools](https://sellbetterai.com/free-tools/) · [Read the pricing report](https://sellbetterai.com/blog/ai-tools-pricing-report-2026.html) · [Technical documentation](https://github.com/seosila/best-ai-tools-to-boost-sales--productivity---growth-2025-05-10-n139z#case-study-building-a-discoverable-bilingual-web-product)
+
+These figures describe delivered scope, not measured increases in rankings, traffic or AI citations.
+
 ## What I work on
 
 | Focus | Practical experience |
 | --- | --- |
 | **Technical SEO** | Site audits, crawlability, indexability, canonicalization, redirects, XML sitemaps, structured data, internal linking, multilingual hreflang, metadata and accessibility |
-| **Search strategy** | Keyword research, SERP analysis, content architecture, long-tail opportunities, international SEO and AI-search discoverability |
+| **Search strategy** | Keyword research, SERP analysis, content architecture, long-tail opportunities, international SEO, generative engine optimization (GEO) and answer engine optimization (AEO) |
 | **Web products** | Research, responsive interfaces, browser-based tools, static site generation, GitHub workflows, Cloudflare Pages deployment and DNS configuration |
 | **Digital marketing** | E-commerce management, Meta advertising, campaign analysis, content strategy and conversion optimization |
 | **Automation** | AI-assisted workflows, n8n, API integrations, Google Search Console workflows and repetitive task automation |
@@ -84,7 +96,7 @@ I use AI-assisted development to accelerate implementation, while maintaining a 
 
 - Expanding a portfolio of useful, lightweight web tools and specialized directories.
 - Improving technical SEO and international search visibility for multilingual sites.
-- Exploring sustainable monetization, AI discovery and practical automation.
+- Exploring sustainable monetization, AI search visibility (GEO/AEO) and practical automation.
 - Turning ideas into working products that solve real problems.
 
 ---
