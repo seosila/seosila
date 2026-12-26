@@ -7,8 +7,8 @@
 <p align="center">
   <a href="https://boxivora.com/">Boxivora</a> ·
   <a href="https://creatortoolsai.com/">CreatorToolsAI</a> ·
-  <a href="https://gameaitools.com/">GameAITools</a> ·
-  <a href="https://sellbetterai.com/">SellBetterAI</a> ·
+  <a href="https://gameaitools.com/?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=directory_discovery">GameAITools</a> ·
+  <a href="https://sellbetterai.com/?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=directory_discovery">SellBetterAI</a> ·
   <a href="https://realaitrader.com/">RealAITrader</a>
 </p>
 
@@ -36,14 +36,14 @@ I use AI-assisted development to accelerate implementation, while maintaining a 
 <td><a href="https://creatortoolsai.com/">Live site</a><br><a href="https://github.com/seosila/creatortoolsai">Source code</a><br><sub>JavaScript · Node.js · ES/DE</sub></td>
 </tr>
 <tr>
-<td width="66" align="center"><a href="https://gameaitools.com/"><img src="assets/gameaitools.svg" width="48" alt="GameAITools"></a></td>
+<td width="66" align="center"><a href="https://gameaitools.com/?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=directory_discovery"><img src="assets/gameaitools.svg" width="48" alt="GameAITools"></a></td>
 <td><strong>GameAITools</strong><br>AI game development directory, editorial comparisons and six original browser-based utilities, with submission and sponsorship workflows.</td>
-<td><a href="https://gameaitools.com/">Live site</a><br><a href="https://github.com/seosila/gameaitools-site">Source code</a><br><sub>HTML · CSS · JavaScript</sub></td>
+<td><a href="https://gameaitools.com/?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=directory_discovery">Live site</a><br><a href="https://github.com/seosila/gameaitools-site">Source code</a><br><sub>HTML · CSS · JavaScript</sub></td>
 </tr>
 <tr>
 <td align="center"><strong>AI</strong></td>
 <td><strong>SellBetterAI</strong><br>Bilingual AI software directory with 59 tool profiles per language, seven original marketing tools, 80 editorial and research pages, and a public pricing dataset.</td>
-<td><a href="https://sellbetterai.com/">Live site</a><br><a href="https://github.com/seosila/best-ai-tools-to-boost-sales--productivity---growth-2025-05-10-n139z">Source &amp; case study</a><br><sub>HTML · CSS · JavaScript · EN/DE</sub></td>
+<td><a href="https://sellbetterai.com/?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=directory_discovery">Live site</a><br><a href="https://github.com/seosila/best-ai-tools-to-boost-sales--productivity---growth-2025-05-10-n139z">Source &amp; case study</a><br><sub>HTML · CSS · JavaScript · EN/DE</sub></td>
 </tr>
 <tr>
 <td align="center"><strong>AI</strong></td>
@@ -60,7 +60,7 @@ I use AI-assisted development to accelerate implementation, while maintaining a 
 
 **Implementation snapshot (December 2026):** 59 bilingual profile pairs with concise answer-led summaries, seven free bilingual tools, 80 guides/comparisons/research pages, and 268 canonical sitemap URLs. Published a 59-product pricing evidence study with official sources, methodology and a downloadable CSV dataset.
 
-[Explore the directory](https://sellbetterai.com/tools.html) · [Try the free tools](https://sellbetterai.com/free-tools/) · [Read the pricing report](https://sellbetterai.com/blog/ai-tools-pricing-report-2026.html) · [Technical documentation](https://github.com/seosila/best-ai-tools-to-boost-sales--productivity---growth-2025-05-10-n139z#case-study-building-a-discoverable-bilingual-web-product)
+[Explore the directory](https://sellbetterai.com/tools.html?utm_source=github&utm_medium=profile&utm_campaign=directory_discovery) · [Try the free tools](https://sellbetterai.com/free-tools/?utm_source=github&utm_medium=profile&utm_campaign=directory_discovery) · [Read the pricing report](https://sellbetterai.com/blog/ai-tools-pricing-report-2026.html?utm_source=github&utm_medium=profile&utm_campaign=directory_discovery) · [Technical documentation](https://github.com/seosila/best-ai-tools-to-boost-sales--productivity---growth-2025-05-10-n139z#case-study-building-a-discoverable-bilingual-web-product)
 
 These figures describe delivered scope, not measured increases in rankings, traffic or AI citations.
 
